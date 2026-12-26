@@ -60,22 +60,10 @@
        content box; let it wrap rather than widen the page. */
     a[href^="mailto:"] { white-space: normal !important; overflow-wrap: anywhere; }
   }
-  .holiday-banner { position: relative; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px var(--space-6); text-align: center; background: #143155; color: #ece5d8; font-size: 1rem; line-height: 1.35; box-sizing: border-box; }
-  .holiday-banner.lights { padding-bottom: 16px; }
-  .holiday-banner.lights::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 8px; background-image: radial-gradient(circle, #ff7a14 0 3px, transparent 3.5px), radial-gradient(circle, #fdc46e 0 3px, transparent 3.5px), radial-gradient(circle, #7bb495 0 3px, transparent 3.5px); background-size: 54px 8px; background-position: 0 0, 18px 0, 36px 0; background-repeat: repeat-x; }
-  .holiday-banner.dawn::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: linear-gradient(90deg, #cc3a0a, #fba04c 40%, #ffe0a0 70%, transparent); }
-  @media (prefers-color-scheme: dark) { .holiday-banner { background: #0b1d35; color: #ece5d8; border-bottom: 1px solid #2c4a72; } }
-  /* Holiday 2026-27 edition, christmas (c2-lights): santa hats and beards on the two headshots. Revert = restore the previous staff.html. */
-  .washed { position: relative; }
-  .santa { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
-  .l-a { fill: #ff7a14; } .l-b { fill: #fdc46e; } .l-c { fill: #7bb495; }
-  .s-red { fill: #c8281e; } .s-white { fill: #fbf9f4; } .s-shade { fill: #e2ddd2; }
 </style>
 </head>
 <body>
 <div style="min-height: 100vh; background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); display: flex; flex-direction: column">
-
-  <div class="holiday-banner lights" role="note"><span>Merry Christmas and happy holidays from Horizon Defense Project.</span></div>
 
   <nav class="nav" style="background: transparent; border: none; padding: var(--space-4) var(--space-6); display: flex; align-items: center; justify-content: space-between; gap: var(--space-4)">
     <a href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--brand-ink)">
@@ -101,7 +89,7 @@
     <section style="display: flex; flex-direction: column; gap: var(--space-4); font-size: 1.05rem; line-height: 1.7; color: var(--color-neutral-800); max-width: 62ch; text-wrap: pretty">
       <p style="margin: 0">Eric Decker is the Founding Counsel and Executive Director of Horizon Defense Project.</p>
       <div class="washed" style="align-self: flex-start; width: min(230px, 60%); border-radius: calc(var(--radius-lg) * 1.15); overflow: hidden; box-shadow: var(--shadow-sm); margin: var(--space-2) 0">
-        <img src="assets/eric-decker-headshot-holiday.jpg" alt="Eric Decker" style="display: block; width: 100%; height: auto">
+        <img src="assets/eric-decker-headshot-newyear.jpg" alt="Eric Decker" style="display: block; width: 100%; height: auto">
       </div>
       <p style="margin: 0">His path to law was not direct. He spent several years in radio, on air as "Eric Thomas." He started his career in Rock and 'Hot talk' formats in Flint and Detroit before he moved to Washington DC to work for Westwood One as a traffic reporter. He returned home to Detroit to work at The Ticket, covering the Lions, Tigers, Red Wings, and Pistons. A self-described "law nerd," he left radio to go back to school. He graduated with both a political science and a law degree from Wayne State University.</p>
       <p style="margin: 0">Eric's first job out of law school was at Lakeshore Legal Aid, representing low-income clients across southeast Michigan — helping people avoid eviction, along with foreclosure and family law matters. He then spent nearly four years as an Assistant Prosecuting Attorney for Wayne County, working violent felony cases in Michigan's Third Circuit. Often, similar facts led to different results depending on what the defense table could afford to do about it.</p>
@@ -121,7 +109,7 @@
         <div style="display: flex; flex-direction: column; gap: var(--space-4); font-size: 1.05rem; line-height: 1.7; color: var(--color-neutral-800); max-width: 62ch; text-wrap: pretty">
           <p style="margin: 0">Josh Holub serves on the board of Horizon Defense Project, supporting its mission to make quality legal defense available regardless of a person’s ability to pay. He brings a background in radio and storytelling to that work, helping guide a project dedicated to protecting the rights of people whose voices can too easily go unheard.</p>
           <div class="washed" style="align-self: flex-start; width: min(230px, 60%); border-radius: calc(var(--radius-lg) * 1.15); overflow: hidden; box-shadow: var(--shadow-sm); margin: var(--space-2) 0">
-            <img src="assets/josh-holub-headshot-holiday.jpg" alt="Josh Holub" style="display: block; width: 100%; height: auto">
+            <img src="assets/josh-holub-headshot-newyear.jpg" alt="Josh Holub" style="display: block; width: 100%; height: auto">
           </div>
           <p style="margin: 0">Josh spent more than a decade producing sports radio in Detroit and San Francisco. At 97.1 The Ticket and KNBR, his work brought together hosts, guests, producers, and broadcast partners under the daily demands of live radio. He also trained new producers and coordinated the San Francisco Giants Radio Network across more than 70 affiliate stations.</p>
           <p style="margin: 0">Based in Detroit, Josh is the creator and producer of Good Hugs, an independent interview podcast, and holds a bachelor’s degree in communication from Oakland University.</p>
@@ -132,9 +120,9 @@
     <section class="split" style="display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1fr); gap: var(--space-8); align-items: start">
       <figure style="margin: 0; display: flex; flex-direction: column; gap: var(--space-3)">
         <div class="washed" style="border-radius: calc(var(--radius-lg) * 1.15); overflow: hidden; box-shadow: var(--shadow-sm)">
-          <img src="assets/horizon-pets-holiday.jpg" alt="Illustration of Eric at home with his dog Charlie and his cats Ember and Winston" style="display: block; width: 100%; height: auto">
+          <img src="assets/horizon-pets-newyear.jpg" alt="Illustration of Eric with his dog Charlie and his cats Ember and Winston, celebrating the new year in Detroit" style="display: block; width: 100%; height: auto">
         </div>
-        <figcaption style="font-size: 0.9rem; line-height: 1.5; color: var(--color-neutral-600)">Charlie, Ember and Winston, at home on the east side.</figcaption>
+        <figcaption style="font-size: 0.9rem; line-height: 1.5; color: var(--color-neutral-600)">Charlie, Ember and Winston, ringing in 2027.</figcaption>
       </figure>
 
       <section class="card elev-md" style="padding: var(--space-6); display: grid; grid-template-columns: 1fr; align-content: start; gap: var(--space-6)">
